@@ -1,7 +1,7 @@
 {
   "name": "Mentions List",
-  "description": "قائمة آخر من منشنك مع تمييز الجدد",
-  "authors": [{ "name": "You" }],
+  "description": "List of recent and new mentions",
+  "authors": [{ "name": "a0c2" }],
   "main": "index.js",
   "vendetta": { "icon": "ic_mention" }
 }
