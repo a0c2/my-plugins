@@ -1,0 +1,7 @@
+{
+  "name": "Mentions List",
+  "description": "قائمة آخر من منشنك مع تمييز الجدد",
+  "authors": [{ "name": "You" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_mention" }
+}
